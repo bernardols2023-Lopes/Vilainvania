@@ -938,8 +938,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Obrigado aos nossos amigos e Professores que nos apoiaram e ajudaram a
-    fazer esse jogo Obrigado ao Luiz Melo que disponibilizou a arte do mago
+  m_text: Obrigado aos nossos amigos que nos apoiaram e ajudaram a fazer esse jogo
+    Obrigado ao Luiz Melo que disponibilizou a arte do mago
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5a727cbb2758ebc42b1733b70ad46789, type: 2}
   m_sharedMaterial: {fileID: 4286255260022459823, guid: 5a727cbb2758ebc42b1733b70ad46789, type: 2}
@@ -2628,7 +2628,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'ALUNOS: Bernardo Lopes, Emanuel Ferreira'
+  m_text: 'Criadores: Bernardo Lopes, Emanuel Ferreira
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5a727cbb2758ebc42b1733b70ad46789, type: 2}
   m_sharedMaterial: {fileID: 4286255260022459823, guid: 5a727cbb2758ebc42b1733b70ad46789, type: 2}
